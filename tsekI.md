@@ -18,6 +18,18 @@ A struct containing pointers to functions called upon certain window events.
 ### [tsekIPos](tsekIPos)
 A utility struct containing size and position data of a rectangle.
 
+### [tsekISocket](tsekISocket)
+A struct containing a handle to a socket.
+
+### [tsekIAddressInfo](tsekIAddressInfo)
+A struct containing info about a host address.
+
+### [tsekITLSContext](tsekITLSContext)
+A struct containing a handle to a TLS context.
+
+### [tsekITLSSocket](tsekITLSSocket)
+A struct containing a handle to a TLS socket
+
 # Enums
 
 ### [tsekIKeyCode](tsekIKeyCode)
@@ -28,4 +40,58 @@ An enum specifying fullscreen state of a window.
 
 ### [tsekIWindowParam](tsekIWindowParam)
 An enum specifying modifiable and retrievable properties of a window.
+
+# Functions
+
+## Windowing
+
+### [tsekI_init(6)](tsekI_init)
+A utility function to initialise a context and window with default window info and load OpenGL.
+
+### [tsekI_fill_context(2)](tsekI_fill_context)
+Initialises a context with required platform-specific info, and binds as default context used in all other functions.
+
+### [tsekI_destroy_context(1)](tsekI_destroy_context)
+Destroys and frees a context.
+
+### [tsekI_create_window(2)](tsekI_create_window)
+Creates a window with specified info.
+
+### [tsekI_create_dummy_window(1)](tsekI_create_dummy_window)
+Creates a window for the sake of it.
+
+### [tsekI_destroy_window(1)](tsekI_destroy_window)
+Destroys and frees a window.
+
+### [tsekI_is_window_closed(1)](tsekI_is_window_closed)
+Returns if window has been closed.
+
+### [tsekI_update_window(1)](tsekI_update_window)
+Registers window events and calls callbacks.
+
+### [tsekI_get_fixed_time()](tsekI_get_fixed_time)
+Returns time since window opening.
+
+### [tsekI_get_time()](tsekI_get_time)
+Returns relative time.
+
+### [tsekI_set_time()](tsekI_set_time)
+Sets relative time.
+
+### [tsekI_allocate_time(3)](tsekI_allocate_time)
+Sleeps for time appropriate to maintain a desired framerate.
+
+### [tsekI_get_cursor_visible(1)](tsekI_get_cursor_visible)
+Returns the cursor visibility in a window.
+
+### [tsekI_set_cursor_visible(2)](tsekI_set_cursor_visible)
+Sets the cursor visibility in a window.
+
+### [tsekI_get_window_param(3)](tsekI_get_window_param)
+Puts value of specified window parameter in given pointer.
+
+### [tsekI_set_window_param(3)](tsekI_set_window_param)
+Sets value of specified window paramater from given pointer.
+
+## Networking
 
