@@ -95,3 +95,65 @@ Sets value of specified window paramater from given pointer.
 
 ## Networking
 
+### [tsekI_network_init()](tsekI_network_init)
+Initialises tsekI networking capabilities.
+
+### [tsekI_network_cleanup()](tsekI_network_cleanup)
+Frees any memory allocated during network initialisation.
+
+### [tsekI_get_address_info(3)](tsekI_get_address_info)
+Runs DNS to find host information.
+
+### [tsekI_display_addrinfo(1)](tsekI_display_addrinfo)
+Displays IP and Port from tsekIAddrInfo
+
+### [tsekI_destroy_address_info(1)](tsekI_destroy_address_info)
+Frees allocated addrinfo.
+
+### [tsekI_socket_create(1)](tsekI_socket_create)
+Initialises a socket for use.
+
+### [tsekI_socket_close(1)](tsekI_socket_close)
+Closes and frees a socket, stopping any connection.
+
+### [tsekI_socket_bind(2)](tsekI_socket_bind)
+Associates a socket with a port to receive connections.
+
+### [tsekI_socket_listen(2)](tsekI_socket_listen)
+Sets a socket to listen for incoming connections.
+
+### [tsekI_socket_accept(3)](tsekI_socket_accept)
+Accepts the first incoming connection, and returns host information.
+
+### [tsekI_socket_connect(2)](tsekI_socket_connect)
+Attempts to connect to a server.
+
+### [tsekI_socket_send(5)](tsekI_socket_send)
+Sends char buffer to the desired socket.
+
+### [tsekI_socket_recv(6)](tsekI_socket_recv)
+Receives data from the desired socket.
+
+### [tsekI_socket_geterror(1)](tsekI_socket_geterror)
+Returns the last error a socket encounters.
+
+### [tsekI_socket_set_nonblocking(2)](tsekI_socket_set_nonblocking)
+Sets a socket to wait or not wait for data when receiving.
+
+### [tsekI_TLS_init(1)](tsekI_TLS_init)
+Initialises TLS capability provided by the OS
+
+### [tsekI_TLS_connect(4)](tsekI_TLS_connect)
+Connects to a secure server with TLS handshake.
+
+### [tsekI_TLS_send(3)](tsekI_TLS_send)
+Sends a message with TLS encryption.
+
+### [tsekI_TLS_recv(3)](tsekI_TLS_recv)
+Receives and decrypts a TLS message.
+
+### [tsekI_TLS_destroy_socket(2)](tsekI_TLS_destroy_socket)
+Destroys and frees a TLS socket, closing connection.
+
+### [tsekI_TLS_destroy_context(1)](tsekI_TLS_destroy_context)
+Destroys and frees a TLS context.
