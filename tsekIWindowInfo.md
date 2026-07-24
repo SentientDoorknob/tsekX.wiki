@@ -13,7 +13,6 @@ typedef struct {
   uint32_t borderWidth;
   uint32_t classId;
   tsekIPixelFormat pixelFormat;
-  uint32_t minMaxDims[4];
 } tsekIWindowInfo;
 ```
 
