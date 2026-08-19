@@ -53,7 +53,7 @@ tsekIWindowInfo info = {
 
 tsekIWindow window;
 
-tsekI_create_window(&window, &info);
+tsekI_create_window(&context, &window, &info);
 ```
 
 ### Notes
