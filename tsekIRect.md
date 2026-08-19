@@ -23,11 +23,3 @@ Describes a rectangle. Contains the position data for the top-left corner of the
 | `y` | `uint32_t` | The y coordinate of the top-left vertex of the rectangle. |
 | `width` | `uint32_t` | The width of the rectangle in pixels. |
 | `height` | `uint32_t` | The height of the rectangle in pixels. |
-
-
-### Notes
-Special behavior, alignment, valid ranges, etc.
-
-### Related
-- `StructName_Init()`
-- `StructName_Destroy()`
