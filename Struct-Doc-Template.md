@@ -28,7 +28,7 @@ Who owns this structure?
 Who allocates it?
 Who frees it?
 
-### Initialization
+### Initialisation
 Explain how the structure should be initialized.
 
 Example:
