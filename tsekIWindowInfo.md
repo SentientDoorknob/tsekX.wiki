@@ -54,13 +54,13 @@ tsekIWindowInfo info = {
 
 tsekIWindow window;
 
-tsekI_create_window(&window, &info);
+tsekI_create_window(&context, &window, &info);
 ```
 
 ### Notes
-- "Default Value" in the members table is used when `tsekIWindowInfo*` is unspecified in [tsekI_init()](tsekI_init).
+- "Default Value" in the members table is used when `tsekIWindowInfo*` is unspecified in [tsekI_quickstart()](tsekI_quickstart).
 - On windows, the window class name is simply the classId as a string for simplicity.
 
 ### Related
-- [`tsekI_init()`](tsekI_init)
+- [`tsekI_quickstart()`](tsekI_quickstart)
 - [`tsekI_create_window()`](tsekI_create_window)
