@@ -57,7 +57,7 @@ tsekI_create_window(&window, &info);
 ```
 
 ### Notes
-- "Default Value" in the members table is used when [`tsekIWindowInfo*`](tsekIWindowInfo) is unspecified in [tsekI_init()](tsekI_init).
+- "Default Value" in the members table is used when [`tsekIWindowInfo*`](tsekIWindowInfo) is unspecified in [tsekI_quickstart()](tsekI_quickstart).
 
 ### Related
 - [`tsekI_quickstart()`](tsekI_quickstart)
