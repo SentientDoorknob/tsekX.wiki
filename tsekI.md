@@ -1,208 +1,162 @@
-Structs
-[tsekIWindow](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIWindow)
+# Structs
 
+### [tsekIWindow](tsekIWindow)
 A struct encapsulating a specific window. Members not directly accessible.
 
-[tsekIContext](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIContext)
-
+### [tsekIContext](tsekIContext)
 A struct encapsulating a windowing context. Members not directly accessible.
 
-[tsekIPixelFormat](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIPixelFormat)
-
+### [tsekIPixelFormat](tsekIPixelFormat)
 A struct specifying information about how pixel data is stored.
 
-[tsekIWindowInfo](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIWindowInfo)
-
+### [tsekIWindowInfo](tsekIWindowInfo)
 A struct specifying parameters for window creation.
 
-[tsekICallbacks](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekICallbacks)
-
+### [tsekICallbacks](tsekICallbacks)
 A struct containing pointers to functions called upon certain window events.
 
-[tsekIRect](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIRect)
-
+### [tsekIRect](tsekIRect)
 A utility struct containing size and position data of a rectangle.
 
-[tsekISocket](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekISocket)
-
+### [tsekISocket](tsekISocket)
 A struct containing a handle to a socket.
 
-[tsekIAddressInfo](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIAddressInfo)
-
+### [tsekIAddressInfo](tsekIAddressInfo)
 A struct containing info about a host address.
 
-[tsekITLSContext](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekITLSContext)
-
+### [tsekITLSContext](tsekITLSContext)
 A struct containing a handle to a TLS context.
 
-[tsekITLSSocket](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekITLSSocket)
-
+### [tsekITLSSocket](tsekITLSSocket)
 A struct containing a handle to a TLS socket
 
-Enums
-[tsekIKeyCode](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIKeyCode)
+# Enums
 
+### [tsekIKeyCode](tsekIKeyCode)
 An enum with platform-agnostic codes for every keyboard and mouse button.
 
-[tsekIWindowState](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIWindowState)
-
+### [tsekIWindowState](tsekIWindowState)
 An enum specifying fullscreen state of a window.
 
-[tsekIWindowParam](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekIWindowParam)
-
+### [tsekIWindowParam](tsekIWindowParam)
 An enum specifying modifiable and retrievable properties of a window.
 
-Functions
-Windowing
-[tsekI_init(0)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_init)
+# Functions
 
+## Windowing
+
+### [tsekI_init(0)](tsekI_init)
 Initialises tsekI.
 
-[tsekI_quickstart(4)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_quickstart)
-
+### [tsekI_quickstart(4)](tsekI_quickstart)
 A utility function to initialise a context and window with default window info and load OpenGL.
 
-[tsekI_fill_context(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_fill_context)
-
+### [tsekI_fill_context(1)](tsekI_fill_context)
 Initialises a context with required platform-specific info, and binds as default context used in all other functions.
 
-[tsekI_destroy_context(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_destroy_context)
-
+### [tsekI_destroy_context(1)](tsekI_destroy_context)
 Destroys and frees a context.
 
-[tsekI_create_window(3)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_create_window)
-
+### [tsekI_create_window(3)](tsekI_create_window)
 Creates a window with specified info.
 
-[tsekI_destroy_window(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_destroy_window)
-
+### [tsekI_destroy_window(1)](tsekI_destroy_window)
 Destroys and frees a window.
 
-[tsekI_is_window_closed(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_is_window_closed)
-
+### [tsekI_is_window_closed(1)](tsekI_is_window_closed)
 Returns if window has been closed.
 
-[tsekI_update_window(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_update_window)
-
+### [tsekI_update_window(1)](tsekI_update_window)
 Registers window events and calls callbacks.
 
-[tsekI_get_time(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_get_time)
-
+### [tsekI_get_time(1)](tsekI_get_time)
 Returns relative time.
 
-[tsekI_get_fixed_time(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_get_fixed_time)
-
+### [tsekI_get_fixed_time(1)](tsekI_get_fixed_time)
 Returns time since window opening.
 
-[tsekI_set_time(2)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_set_time)
-
+### [tsekI_set_time(2)](tsekI_set_time)
 Sets relative time.
 
-[tsekI_allocate_time(4)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_allocate_time)
-
+### [tsekI_allocate_time(4)](tsekI_allocate_time)
 Sleeps for time appropriate to maintain a desired framerate.
 
-[tsekI_get_cursor_visible(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_get_cursor_visible)
-
+### [tsekI_get_cursor_visible(1)](tsekI_get_cursor_visible)
 Returns the cursor visibility in a window.
 
-[tsekI_set_cursor_visible(2)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_set_cursor_visible)
-
+### [tsekI_set_cursor_visible(2)](tsekI_set_cursor_visible)
 Sets the cursor visibility in a window.
 
-[tsekI_swap_buffers(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_swap_buffers)
-
+### [tsekI_swap_buffers(1)](tsekI_swap_buffers)
 Swaps the display and rendering buffer of the window for graphics purposes.
 
-[tsekI_get_param(3)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_get_param)
-
+### [tsekI_get_param(3)](tsekI_get_param)
 Puts value of specified window parameter in given pointer.
 
-[tsekI_set_param(3)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_set_param)
-
+### [tsekI_set_param(3)](tsekI_set_param)
 Sets value of specified window paramater from given pointer.
 
-Networking
-[tsekI_init_network(0)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_init_network)
+## Networking
 
+### [tsekI_init_network(0)](tsekI_init_network)
 Initialises tsekI networking capabilities.
 
-[tsekI_cleanup_network(0)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_cleanup_network)
-
+### [tsekI_cleanup_network(0)](tsekI_cleanup_network)
 Frees any memory allocated during network initialisation.
 
-[tsekI_get_address_info(3)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_get_address_info)
-
+### [tsekI_get_address_info(3)](tsekI_get_address_info)
 Runs DNS to find host information.
 
-[tsekI_display_addrinfo(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_display_addrinfo)
-
+### [tsekI_display_addrinfo(1)](tsekI_display_addrinfo)
 Displays IP and Port from tsekIAddrInfo
 
-[tsekI_destroy_address_info(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_destroy_address_info)
-
+### [tsekI_destroy_address_info(1)](tsekI_destroy_address_info)
 Frees allocated addrinfo.
 
-[tsekI_socket_create(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_create)
-
+### [tsekI_socket_create(1)](tsekI_socket_create)
 Initialises a socket for use.
 
-[tsekI_socket_close(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_close)
-
+### [tsekI_socket_close(1)](tsekI_socket_close)
 Closes and frees a socket, stopping any connection.
 
-[tsekI_socket_bind(2)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_bind)
-
+### [tsekI_socket_bind(2)](tsekI_socket_bind)
 Associates a socket with a port to receive connections.
 
-[tsekI_socket_listen(2)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_listen)
-
+### [tsekI_socket_listen(2)](tsekI_socket_listen)
 Sets a socket to listen for incoming connections.
 
-[tsekI_socket_accept(3)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_accept)
-
+### [tsekI_socket_accept(3)](tsekI_socket_accept)
 Accepts the first incoming connection, and returns host information.
 
-[tsekI_socket_connect(2)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_connect)
-
+### [tsekI_socket_connect(2)](tsekI_socket_connect)
 Attempts to connect to a server.
 
-[tsekI_socket_send(4)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_send)
-
+### [tsekI_socket_send(4)](tsekI_socket_send)
 Sends char buffer to the desired socket.
 
-[tsekI_socket_recv(4)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_recv)
-
+### [tsekI_socket_recv(4)](tsekI_socket_recv)
 Receives data from the desired socket.
 
-[tsekI_socket_geterror(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_geterror)
-
+### [tsekI_socket_geterror(1)](tsekI_socket_geterror)
 Returns the last error a socket encounters.
 
-[tsekI_socket_set_nonblocking(2)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_socket_set_nonblocking)
-
+### [tsekI_socket_set_nonblocking(2)](tsekI_socket_set_nonblocking)
 Sets a socket to wait or not wait for data when receiving.
 
-[tsekI_TLS_init(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_TLS_init)
-
+### [tsekI_TLS_init(1)](tsekI_TLS_init)
 Initialises TLS capability provided by the OS
 
-[tsekI_TLS_connect(4)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_TLS_connect)
-
+### [tsekI_TLS_connect(4)](tsekI_TLS_connect)
 Connects to a secure server with TLS handshake.
 
-[tsekI_TLS_send(3)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_TLS_send)
-
+### [tsekI_TLS_send(3)](tsekI_TLS_send)
 Sends a message with TLS encryption.
 
-[tsekI_TLS_recv(3)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_TLS_recv)
-
+### [tsekI_TLS_recv(3)](tsekI_TLS_recv)
 Receives and decrypts a TLS message.
 
-[tsekI_TLS_destroy_socket(2)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_TLS_destroy_socket)
-
+### [tsekI_TLS_destroy_socket(2)](tsekI_TLS_destroy_socket)
 Destroys and frees a TLS socket, closing connection.
 
-[tsekI_TLS_destroy_context(1)](https://github.com/SentientDoorknob/tsekX/wiki/tsekI/tsekI_TLS_destroy_context)
-
+### [tsekI_TLS_destroy_context(1)](tsekI_TLS_destroy_context)
 Destroys and frees a TLS context.
