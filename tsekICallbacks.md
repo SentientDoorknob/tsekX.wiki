@@ -41,7 +41,7 @@ Each window contains an instance of this struct, which can be set by [tsekI_set_
 ### Lifetime
 Owned by the [tsekIWindow](tsekIWindow) it represents, and is automatically allocated and freed alongside the rest of the window.
 
-### Initialization
+### Initialisation
 When registering callbacks, declare an instance of the struct, and pass by reference to [tsekI_get_param()](tsekI_get_param) and [tsekI_set_param()](tsekI_set_param). It can then safely fall out of scope.
 
 Example:
@@ -54,9 +54,6 @@ callbacks.key_down = OnKeyDown;
 ...
 tsekI_set_param(&window, TSEKI_CALLBACKS, &callbacks);
 ```
-
-### Notes
-Special behavior, alignment, valid ranges, etc.
 
 ### Related
 - `[tsekI_get_param()](tsekI_get_param)`
