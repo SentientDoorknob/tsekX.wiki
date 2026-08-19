@@ -13,7 +13,7 @@ typedef struct {
 ```
 
 ### Description
-This struct represents a context, although contains no intelligible data to be accessed by the user. Instead, it contains a pointer to a platform-specific struct defined in [tsekW](tsekW) or [tsekL](tsekL), used to encapsulate information necessary for what the specific kernel requires. None of this information should ever need accessing.
+This struct encapsulates a windowing context, although contains no intelligible data to be accessed by the user. Instead, it contains a pointer to a platform-specific struct defined in [tsekW](tsekW) or [tsekL](tsekL), used to store information necessary for what the specific kernel requires. None of this information should ever need accessing. Each window keeps a pointer to the context it was created under, so the context only needs passing to non-window-specific functions such as [tsekI_get_time()](tsekI_get_time). Networking functions do not require a context.
 
 ### Members
 
@@ -25,17 +25,17 @@ This struct represents a context, although contains no intelligible data to be a
 The struct itself is user-owned, however the data it points to is allocated during initialisation, and is freed with the function [tsekI_destroy_context()](tsekI_destroy_context). 
 
 ### Initialisation
-The struct should be declared and passed by pointer to either [tsekI_init()](tsekI_init) or [tsekI_fill_context()](tsekI_fill_context)
+The struct should be declared and passed by pointer to either [tsekI_quickstart()](tsekI_quickstart) or [tsekI_fill_context()](tsekI_fill_context)
 
 Example:
 
 ```c
 tsekIContext context;
 ...
-tsekI_init(&context, &window, NULL, L"Window Name", true, true);
+tsekI_quickstart(&context, &window, NULL, L"Window Title");
 ```
 
 ### Related
-- [`tsekI_init()`](tsekI_init)
+- [`tsekI_quickstart()`](tsekI_quickstart)
 - [`tsekI_fill_context()`](tsekI_fill_context)
 - [`tsekI_destroy_context()`](tsekI_destroy_context)
