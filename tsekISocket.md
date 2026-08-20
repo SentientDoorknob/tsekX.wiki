@@ -37,4 +37,4 @@ tsekI_socket_create(&socket);
 ```
 
 ### Related
-- `[tsekI_socket_create()](tsekI_socket_create)`
+- [`tsekI_socket_create()`](tsekI_socket_create)
