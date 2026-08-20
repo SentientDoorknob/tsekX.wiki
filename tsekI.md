@@ -107,7 +107,7 @@ Frees any memory allocated during network initialisation.
 ### [tsekI_get_address_info(3)](tsekI_get_address_info)
 Runs DNS to find host information.
 
-### [tsekI_display_address_info(1)](tsekI_display_address_info)
+### [tsekI_unpack_address_info(3)](tsekI_unpack_address_info)
 Displays IP and Port from tsekIAddrInfo
 
 ### [tsekI_destroy_address_info(1)](tsekI_destroy_address_info)
