@@ -21,10 +21,10 @@ The member `inner` stores a pointer a platform specific implementation, containi
 | `inner` | `void*` | A pointer to platform-specific implementation. |
 
 ### Lifetime
-Declared by user, allocated by [tsekI_get_address_info()](tsekI_get_address_info), freed by [tsekI_destroy_address_info()](tsekI_destroy_address_info).
+Declared by user, allocated by [tsekI_get_address_info()](tsekI_get_address_info) and freed by [tsekI_destroy_address_info()](tsekI_destroy_address_info).
 
 ### Initialisation
-Should be declared and passed by reference to [tsekI_get_address_info()](tsekI_get_address_info()].
+Should be declared and passed by reference to [tsekI_get_address_info()](tsekI_get_address_info)
 
 ```c
 tsekIAddressInfo info;
@@ -36,6 +36,6 @@ tsekI_destroy_address_info(&info);
 ```
 
 ### Related
-- [`tsekI_get_address_info()`](tsekI_get_address_info()]
+- [`tsekI_get_address_info()`](tsekI_get_address_info)
 - [`tsekI_destroy_address_info()`](tsekI_destroy_address_info)
-- [`tsekI_unpack_address_info()`](tsekI_unpack_address_info).
+- [`tsekI_unpack_address_info()`](tsekI_unpack_address_info)
