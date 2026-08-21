@@ -10,7 +10,6 @@ typedef struct {
   const wchar_t* title;
   uint32_t width, height;
   int32_t x, y;
-  uint32_t borderWidth;
   uint32_t classId;
   tsekIPixelFormat pixelFormat;
 } tsekIWindowInfo;
