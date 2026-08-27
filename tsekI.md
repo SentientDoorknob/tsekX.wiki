@@ -60,8 +60,11 @@ Destroys and frees a context.
 ### [tsekI_create_window(3)](tsekI_create_window)
 Creates a window with specified info.
 
+### [tsekI_close_window(1)](tsekI_close_window)
+Closes a window.
+
 ### [tsekI_destroy_window(1)](tsekI_destroy_window)
-Destroys and frees a window.
+Frees a window.
 
 ### [tsekI_is_window_closed(1)](tsekI_is_window_closed)
 Returns if window has been closed.
